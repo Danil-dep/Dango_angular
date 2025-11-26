@@ -1,0 +1,23 @@
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2>Контакты</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <h3>Наши контакты</h3>
+        <p>📍 Москва, ул. Сакуры, 15</p>
+        <p>📞 +7 (999) 123-45-67</p>
+        <p>✉️ info@dango.ru</p>
+        <p>🕒 Ежедневно с 10:00 до 22:00</p>
+      </div>
+      
+      <form class="contact-form" (ngSubmit)="onSubmit()">
+        <h3>Забронировать стол</h3>
+        <input type="text" placeholder="Ваше имя" [(ngModel)]="contactForm.name" name="name" required>
+        <input type="email" placeholder="Email" [(ngModel)]="contactForm.email" name="email" required>
+        <input type="tel" placeholder="Телефон" [(ngModel)]="contactForm.phone" name="phone" required>
+        <textarea placeholder="Сообщение" [(ngModel)]="contactForm.message" name="message" rows="4"></textarea>
+        <button type="submit" class="btn primary">Отправить</button>
+      </form>
+    </div>
+  </div>
+</section>

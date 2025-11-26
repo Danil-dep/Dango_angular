@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+
+.footer {
+  position: absolute;
+  font-family: "Russo One", sans-serif;
+  font-size: 14px;
+  width: 100%;
+  max-width: 1148px;
+  margin-left: 293px;
+  margin-right: -8px;
+  background: #161616;
+  color: #F4EAEA;
+  padding: 3rem 2rem 1rem;
+  border-top: 1px solid #F4EAEA;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1150px;
+  margin-bottom: 2rem;
+}
+
+.footer-section {
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+  max-width: 600px;
+}
+.footer-section-menu {
+  display: flex;
+  width: 400px;
+  margin: auto 0;
+  border-left: 1px solid #F4EAEA;
+}
+.footer-section-menu a {
+  display: flex;
+  padding: 5px;
+  color: #F4EAEA;
+  text-decoration: none;
+}
+.footer-section-menu div {
+  margin-left: 10%;
+}
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 1rem;
+}
+
+.footer-section-services {
+  padding-right: 40px;
+  margin: 15px auto;
+}
+.footer-section-services a {
+  padding: 5px;
+}
+.footer-section-info p {
+  margin-bottom: 0.5rem;
+}
+.footer-section a {
+  display: flex;
+  margin-bottom: 0.5rem;
+  color: #F4EAEA;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+}
+
+.info-adres, .info-phone {
+  padding: -9px;
+}
