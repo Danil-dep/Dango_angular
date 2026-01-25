@@ -1,0 +1,107 @@
+<div class="login-page">
+  <div class="login-container">
+    <!-- Заголовок -->
+    <div class="login-header">
+      <h1>Вход в аккаунт</h1>
+      <p>Введите email для получения кода подтверждения</p>
+    </div>
+
+    <!-- Форма входа -->
+    <div class="login-form">
+      <!-- Поле для email -->
+      <div class="form-group" [class.hidden]="showCodeField" *ngIf="step === 1" (ngSubmit)="sendCode()">
+        <label for="email">Email</label>
+        <input 
+          type="email" 
+          id="email"
+          [(ngModel)]="email"
+          name="email"
+          placeholder="Введите email" required
+          [disabled]="isLoading">
+        <p class="helper-text">На этот email будет отправлен код подтверждения</p>
+      </div>
+
+      <!-- Кнопка отправки кода -->
+      <div class="form-group" [class.hidden]="showCodeField" *ngIf="step === 2" (ngSubmit)="verifyCode">
+        <button 
+          type="submit"
+          class="send-btn"
+          (click)="sendCode()"
+          [disabled]="!email || isLoading">
+          <span *ngIf="!isLoading">Отправить код</span>
+          <span *ngIf="isLoading" class="loading">Отправка...</span>
+        </button>
+      </div>
+
+      <!-- Поле для кода (появляется после отправки) -->
+      <div class="form-group" *ngIf="showCodeField">
+        <label for="code">Код подтверждения</label>
+        <div class="code-input-container">
+          <input 
+            type="text" 
+            id="code"
+            name="code"
+            [(ngModel)]="code"
+            placeholder="Код из письма" required
+            maxlength="6"
+            [disabled]="isLoading">
+          
+          <!-- Таймер обратного отсчета -->
+          <div class="countdown" *ngIf="countdown > 0">
+            Повторная отправка через {{countdown}} сек
+          </div>
+          
+          <!-- Кнопка повторной отправки -->
+          <button 
+            class="resend-btn"
+            (click)="resendCode()"
+            [disabled]="countdown > 0 || isLoading"
+            *ngIf="countdown === 0">
+            <span *ngIf="!codeResent">Отправить код еще раз</span>
+            <span *ngIf="codeResent" class="success">✓ Код отправлен</span>
+          </button>
+        </div>
+        
+        <p class="helper-text">Код отправлен на {{email}}. Проверьте почту.</p>
+      </div>
+
+      <!-- Кнопка проверки кода -->
+      <div class="form-group" *ngIf="showCodeField">
+        <div class="button-group">
+          <button 
+            class="verify-btn"
+            (click)="verifyCode()"
+            [disabled]="verificationCode.length !== 6 || isLoading">
+            <span *ngIf="!isLoading">Войти</span>
+            <span *ngIf="isLoading" class="loading">Проверка...</span>
+          </button>
+          
+          <button 
+            class="cancel-btn"
+            (click)="cancel()"
+            [disabled]="isLoading">
+            Отмена
+          </button>
+        </div>
+      </div>
+
+      <!-- Разделитель -->
+      <div class="divider" *ngIf="!showCodeField">
+        <span>или</span>
+      </div>
+
+      <!-- Социальные сети -->
+      <div class="social-login" *ngIf="!showCodeField">
+        <p>Войти с помощью</p>
+        <div class="social-buttons">
+          <button class="social-btn google" (click)="loginWithSocial('google')">
+            <span class="social-icon">G</span>
+            Google
+          </button>
+        </div>
+      </div>
+
+      <p>{{ message }}</p>
+    </div>
+  </div>
+</div>

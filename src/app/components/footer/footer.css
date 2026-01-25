@@ -1,25 +1,24 @@
-@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
-
 .footer {
   position: absolute;
   font-family: "Russo One", sans-serif;
   font-size: 14px;
-  width: 100%;
-  max-width: 1148px;
-  margin-left: 293px;
-  margin-right: -8px;
+  width: 96.1%;
+  margin-left: -1%;
   background: #161616;
-  color: #F4EAEA;
   padding: 3rem 2rem 1rem;
   border-top: 1px solid #F4EAEA;
+}
+
+.logo-img {
+  background-image: url(../../../assets/images/icons/logo-svg.svg);
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 50px;
 }
 
 .footer-content {
   display: flex;
   justify-content: space-between;
-  width: 100%;
-  max-width: 1150px;
-  margin-bottom: 2rem;
 }
 
 .footer-section {
@@ -54,6 +53,9 @@
 }
 .footer-section-services a {
   padding: 5px;
+}
+.footer-section-info {
+  margin-left: 1%;
 }
 .footer-section-info p {
   margin-bottom: 0.5rem;

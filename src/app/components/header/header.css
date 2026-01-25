@@ -1,17 +1,41 @@
-@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
-
 .header {
-  font-family: "Russo One", sans-serif;
-  font-style: normal;
   margin-left: -10px;
   background: #161616;
-  color: #F4EAEA;
   position: fixed;
   top: 0;
   width: 101%;
   z-index: 1000;
   max-height: 80px;
   border-bottom: 1px solid #F4EAEA;
+}
+
+.search-img {
+  background-image: url(../../../assets/images/icons/search-svg.svg);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 20px;
+}
+.adres-img {
+  background-image: url(../../../assets/images/icons/adres-svg.svg);
+  background-repeat: no-repeat;
+  width: 20px;
+  height: 25px;
+  margin-top: 20px;
+  margin-right: 5px;
+}
+.phone-img {
+  background-image: url(../../../assets/images/icons/phone-svg.svg);
+  background-repeat: no-repeat;
+  width: 30px;
+  height: 30px;
+  margin-top: 20px;
+  margin-right: 5px;
+}
+.logo-img {
+  background-image: url(../../../assets/images/icons/logo-svg.svg);
+  background-repeat: no-repeat;
+  width: 200px;
+  height: 50px;
 }
 
 .nav {
