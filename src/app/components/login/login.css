@@ -4,7 +4,8 @@
   align-items: center;
   min-height: 80vh;
   padding: 2rem;
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  margin-top: 50px;
 }
 
 .login-container {
@@ -38,6 +39,8 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  color: #666;
+  margin-bottom: -60px;
 }
 
 .form-group {
@@ -57,7 +60,7 @@
 }
 
 .form-group input {
-  width: 100%;
+  width: 95%;
   padding: 1rem;
   border: 2px solid #e0e0e0;
   border-radius: 10px;
@@ -68,9 +71,9 @@
 
 .form-group input:focus {
   outline: none;
-  border-color: #e91e63;
+  border-color: #161616;
   background: white;
-  box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+  box-shadow: 0 0 0 1px rgb(117, 116, 116);
 }
 
 .form-group input:disabled {
@@ -210,6 +213,7 @@
   align-items: center;
   text-align: center;
   margin: 1.5rem 0;
+  margin-top: -30px;
 }
 
 .divider::before,
@@ -227,6 +231,7 @@
 
 .social-login {
   text-align: center;
+  margin-top: -30px;
 }
 
 .social-login p {
@@ -263,30 +268,12 @@
 }
 
 .social-btn.google {
-  border-color: #4285f4;
-  color: #4285f4;
+  border-color: #161616;
+  color: #161616;
 }
 
 .social-btn.google:hover {
   background: #f8f9ff;
-}
-
-.social-btn.yandex {
-  border-color: #ffcc00;
-  color: #000;
-}
-
-.social-btn.yandex:hover {
-  background: #fffdf0;
-}
-
-.social-btn.vk {
-  border-color: #4c75a3;
-  color: #4c75a3;
-}
-
-.social-btn.vk:hover {
-  background: #f0f7ff;
 }
 
 .social-icon {
